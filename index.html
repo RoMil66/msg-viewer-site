@@ -139,6 +139,14 @@
         footer a { color: var(--text2); text-decoration: none; margin: 0 12px; }
         footer a:hover { color: var(--text); }
         footer .copy { margin-top: 12px; }
+        /* Sister-app cross-link. The inline link must not get the footer's 12px side margin,
+           or the sentence reads "... gibt es   PST Viewer  ." */
+        footer .sibling { margin-top: 16px; font-size: 12px; }
+        footer .sibling a { margin: 0; color: var(--accent); }
+        .sibling-app { padding: 60px 20px; background: var(--bg); text-align: center; }
+        .sibling-app h2 { font-size: 24px; font-weight: 700; margin-bottom: 12px; }
+        .sibling-app p { font-size: 17px; color: var(--text2); max-width: 560px; margin: 0 auto 20px; }
+        .sibling-app a { color: var(--accent); font-weight: 600; text-decoration: none; }
         @media (max-width: 600px) {
             .hero h1 { font-size: 32px; }
             .hero .tagline { font-size: 17px; }
@@ -348,6 +356,15 @@
     </div>
 </section>
 
+<section class="sibling-app" id="pst-viewer">
+    <h2 lang-content="de" class="active-lang">Auch von uns: PST Viewer</h2>
+    <h2 lang-content="en">Also from us: PST Viewer</h2>
+    <p lang-content="de" class="active-lang">Ein ganzes Outlook-Archiv statt einzelner Nachrichten? PST Viewer öffnet .pst- und .ost-Dateien mit Ordnern, Suche und Export, ebenfalls komplett offline und ohne Outlook.</p>
+    <p lang-content="en">A whole Outlook archive rather than single messages? PST Viewer opens .pst and .ost files with folders, search and export, also completely offline and without Outlook.</p>
+    <a href="https://romil66.github.io/pst-viewer-site/" lang-content="de" class="active-lang">Mehr über PST Viewer →</a>
+    <a href="https://romil66.github.io/pst-viewer-site/" lang-content="en">Learn more about PST Viewer →</a>
+</section>
+
 <section class="cta-bottom">
     <h2 lang-content="de" class="active-lang">Jetzt .msg Dateien öffnen.</h2>
     <h2 lang-content="en">Open .msg files now.</h2>
@@ -365,6 +382,8 @@
         <a href="mailto:MsgViewer4Mac@outlook.com" lang-content="de" class="active-lang">Kontakt</a>
         <a href="mailto:MsgViewer4Mac@outlook.com" lang-content="en">Contact</a>
     </div>
+    <div class="sibling active-lang" lang-content="de">Ein ganzes Outlook-Archiv statt einzelner E-Mails? Dafür gibt es <a href="https://romil66.github.io/pst-viewer-site/">PST Viewer</a>.</div>
+    <div class="sibling" lang-content="en">A whole Outlook archive instead of single emails? That's what <a href="https://romil66.github.io/pst-viewer-site/">PST Viewer</a> is for.</div>
     <div class="copy" lang-content="de" class="active-lang">© 2026 Robert Milberger. Alle Rechte vorbehalten.</div>
     <div class="copy" lang-content="en">© 2026 Robert Milberger. All rights reserved.</div>
 </footer>
