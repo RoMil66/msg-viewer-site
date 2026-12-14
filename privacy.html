@@ -52,7 +52,8 @@
 
 <h2>Netzwerkzugriff</h2>
 <p>Die App stellt <strong>keine Netzwerkverbindungen</strong> her. Es gibt keine Server, keine APIs, keine Telemetrie und keine Analyse-Dienste.</p>
-<p>Offline, auch bei HTML-Mails: Externe Bilder und Tracking-Pixel in E-Mails werden <strong>blockiert</strong> und nie nachgeladen, JavaScript ist abgeschaltet. Unter macOS enthält die App die Berechtigung „ausgehende Netzwerkverbindungen“, weil die Darstellungs-Engine von macOS (WebKit) sie zum Anzeigen von HTML benötigt. Die App nutzt sie nicht.</p>
+<p>Offline, auch bei HTML-Mails: Externe Bilder und Tracking-Pixel in E-Mails werden <strong>blockiert</strong>, JavaScript ist abgeschaltet. Unter macOS enthält die App die Berechtigung „ausgehende Netzwerkverbindungen“, weil die Darstellungs-Engine von macOS (WebKit) sie zum Anzeigen von HTML benötigt.</p>
+<p>Einzige Ausnahme: Beim Export als PDF oder beim Drucken einer HTML-Mail, die auf Bilder im Internet verweist, fragt die App, ob diese Bilder geladen werden sollen. Nur wenn Sie „Bilder laden“ wählen, ruft Ihr Mac sie für diesen einen Export direkt beim jeweiligen Server ab. Der Absender kann dann sehen, dass und wann die Mail geöffnet wurde, sowie Ihre IP-Adresse. Andere Inhalte als Bilder werden auch dann nicht geladen. Wir selbst erhalten dabei keine Daten.</p>
 
 <h2>Tracking &amp; Analyse</h2>
 <p>MSG Viewer verwendet <strong>kein Tracking</strong>, keine Cookies, keine Analyse-SDKs und keine Werbung.</p>
@@ -80,7 +81,8 @@ E-Mail: <a href="mailto:MsgViewer4Mac@outlook.com">MsgViewer4Mac@outlook.com</a>
 
 <h2>Network Access</h2>
 <p>The app makes <strong>no network connections</strong>. There are no servers, no APIs, no telemetry, and no analytics services.</p>
-<p>Offline, even for HTML mail: remote images and tracking pixels in e-mails are <strong>blocked</strong> and never loaded, and JavaScript is disabled. On macOS the app carries the “outgoing network connections” permission because the macOS rendering engine (WebKit) requires it to display HTML. The app does not use it.</p>
+<p>Offline, even for HTML mail: remote images and tracking pixels in e-mails are <strong>blocked</strong>, and JavaScript is disabled. On macOS the app carries the “outgoing network connections” permission because the macOS rendering engine (WebKit) requires it to display HTML.</p>
+<p>The only exception: when you export as PDF or print an HTML e-mail that links to images on the internet, the app asks whether to load them. Only if you choose “Load Images” does your Mac fetch them, for that one export, directly from the server in question. The sender can then see that and when the e-mail was opened, as well as your IP address. Nothing other than images is loaded even then. We receive no data in the process.</p>
 
 <h2>Tracking &amp; Analytics</h2>
 <p>MSG Viewer uses <strong>no tracking</strong>, no cookies, no analytics SDKs, and no advertising.</p>
