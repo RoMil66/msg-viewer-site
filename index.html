@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MSG Viewer — Outlook .msg Dateien öffnen auf dem Mac</title>
-    <meta name="description" content="MSG Viewer öffnet Outlook .msg Dateien direkt auf dem Mac — ohne Microsoft Outlook, ohne Abo, ohne Cloud.">
-    <meta id="meta-title-en" name="x-title-en" content="MSG Viewer — Open Outlook .msg files on your Mac">
-    <meta id="meta-desc-en" name="x-desc-en" content="MSG Viewer opens Outlook .msg files directly on your Mac — no Microsoft Outlook, no subscription, no cloud.">
+    <title>MSG Viewer — E-Mail-Dateien öffnen auf dem Mac: .msg, .eml, .mbox</title>
+    <meta name="description" content="MSG Viewer öffnet E-Mail-Dateien direkt auf dem Mac: Outlook-Mails (.msg), .eml, Postfächer (.mbox) und winmail.dat. Ohne Microsoft Outlook, ohne Abo, ohne Cloud.">
+    <meta id="meta-title-en" name="x-title-en" content="MSG Viewer — Open email files on your Mac: .msg, .eml, .mbox">
+    <meta id="meta-desc-en" name="x-desc-en" content="MSG Viewer opens email files directly on your Mac: Outlook messages (.msg), .eml, mailboxes (.mbox) and winmail.dat. No Microsoft Outlook, no subscription, no cloud.">
     <style>
         :root {
             --bg: #fbfbfd; --bg-alt: #f5f5f7; --text: #1d1d1f; --text2: #6e6e73;
@@ -188,8 +188,8 @@
         </svg>
     </div>
     <h1>MSG Viewer</h1>
-    <p class="tagline active-lang" lang-content="de">Outlook .msg Dateien öffnen auf dem Mac — ohne Microsoft Outlook, ohne Abo, ohne Cloud.</p>
-    <p class="tagline" lang-content="en">Open Outlook .msg files on your Mac — no Microsoft Outlook, no subscription, no cloud.</p>
+    <p class="tagline active-lang" lang-content="de">E-Mail-Dateien öffnen auf dem Mac: .msg aus Outlook, .eml, .mbox und winmail.dat. Ohne Microsoft Outlook, ohne Abo, ohne Cloud.</p>
+    <p class="tagline" lang-content="en">Open email files on your Mac: .msg from Outlook, .eml, .mbox and winmail.dat. No Microsoft Outlook, no subscription, no cloud.</p>
     <a class="cta" href="https://apps.apple.com/app/msg-viewer/id6767487226" lang-content="de">Kostenlos laden</a>
     <a class="cta" href="https://apps.apple.com/app/msg-viewer/id6767487226" lang-content="en">Download Free</a>
     <p class="price active-lang" lang-content="de">Kostenlos testen · 5 Tage gratis · macOS 13 Ventura oder neuer</p>
@@ -242,7 +242,7 @@
             <div class="feature-card">
                 <div class="feature-icon">📁</div>
                 <h3>Ordner laden</h3>
-                <p>Öffnen Sie einen ganzen Ordner voller .msg Dateien auf einmal. Suchen, filtern und sortieren Sie Ihre E-Mails.</p>
+                <p>Öffnen Sie einen ganzen Ordner voller E-Mail-Dateien auf einmal. Suchen, filtern und sortieren Sie Ihre E-Mails.</p>
             </div>
             <div class="feature-card">
                 <div class="feature-icon">📄</div>
@@ -284,7 +284,7 @@
             <div class="feature-card">
                 <div class="feature-icon">📁</div>
                 <h3>Open Folders</h3>
-                <p>Load an entire folder of .msg files at once. Search, filter, and sort your emails.</p>
+                <p>Load an entire folder of email files at once. Search, filter, and sort your emails.</p>
             </div>
             <div class="feature-card">
                 <div class="feature-icon">📄</div>
@@ -462,8 +462,8 @@
 </section>
 
 <section class="cta-bottom">
-    <h2 lang-content="de" class="active-lang">Jetzt .msg Dateien öffnen.</h2>
-    <h2 lang-content="en">Open .msg files now.</h2>
+    <h2 lang-content="de" class="active-lang">Jetzt E-Mail-Dateien öffnen.</h2>
+    <h2 lang-content="en">Open email files now.</h2>
     <p class="sub active-lang" lang-content="de">Kein Outlook. Kein Abo. 5 Tage kostenlos testen.</p>
     <p class="sub" lang-content="en">No Outlook. No subscription. Try free for 5 days.</p>
     <a class="cta" href="https://apps.apple.com/app/msg-viewer/id6767487226" lang-content="de">Kostenlos laden</a>
@@ -495,13 +495,13 @@ function setLang(lang) {
     document.getElementById('lang-btn').textContent = lang === 'de' ? 'EN' : 'DE';
     document.documentElement.lang = lang;
     if (lang === 'en') {
-        document.title = 'MSG Viewer — Open Outlook .msg files on your Mac';
+        document.title = 'MSG Viewer — Open email files on your Mac: .msg, .eml, .mbox';
         document.querySelector('meta[name="description"]').content =
-            'MSG Viewer opens Outlook .msg files directly on your Mac — no Microsoft Outlook, no subscription, no cloud.';
+            'MSG Viewer opens email files directly on your Mac: Outlook messages (.msg), .eml, mailboxes (.mbox) and winmail.dat. No Microsoft Outlook, no subscription, no cloud.';
     } else {
-        document.title = 'MSG Viewer — Outlook .msg Dateien öffnen auf dem Mac';
+        document.title = 'MSG Viewer — E-Mail-Dateien öffnen auf dem Mac: .msg, .eml, .mbox';
         document.querySelector('meta[name="description"]').content =
-            'MSG Viewer öffnet Outlook .msg Dateien direkt auf dem Mac — ohne Microsoft Outlook, ohne Abo, ohne Cloud.';
+            'MSG Viewer öffnet E-Mail-Dateien direkt auf dem Mac: Outlook-Mails (.msg), .eml, Postfächer (.mbox) und winmail.dat. Ohne Microsoft Outlook, ohne Abo, ohne Cloud.';
     }
 }
 
