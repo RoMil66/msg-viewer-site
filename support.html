@@ -49,7 +49,7 @@
 <h2>Häufige Fragen</h2>
 
 <h3 style="font-size:16px; margin-top:20px; margin-bottom:8px;">Welche Dateien kann MSG Viewer öffnen?</h3>
-<p>MSG Viewer öffnet <code>.msg</code>-Dateien, wie sie von Microsoft Outlook beim Exportieren von E-Mails erstellt werden, Outlook-Vorlagen (<code>.oft</code>) und E-Mails im Internetformat (<code>.eml</code>), etwa aus Apple Mail, Thunderbird oder dem Webmail-Download. Eine <code>.eml</code> öffnen Sie per Rechtsklick › Öffnen mit › MSG Viewer oder indem Sie sie auf das Fenster ziehen.</p>
+<p>MSG Viewer öffnet <code>.msg</code>-Dateien, wie sie von Microsoft Outlook beim Exportieren von E-Mails erstellt werden, Outlook-Vorlagen (<code>.oft</code>) und E-Mails im Internetformat (<code>.eml</code>), etwa aus Apple Mail, Thunderbird oder dem Webmail-Download, außerdem Postfächer (<code>.mbox</code>), Apple-Mail-Dateien (<code>.emlx</code>) und Webarchive (<code>.mht</code>). Eine <code>.eml</code> öffnen Sie per Rechtsklick › Öffnen mit › MSG Viewer oder indem Sie sie auf das Fenster ziehen.</p>
 
 <h3 style="font-size:16px; margin-top:20px; margin-bottom:8px;">Wie öffne ich eine .msg Datei?</h3>
 <ul>
@@ -89,6 +89,9 @@
 <h3 style="font-size:16px; margin-top:20px; margin-bottom:8px;" id="smime">Was passiert mit signierten oder verschlüsselten Mails (S/MIME)?</h3>
 <p>Signierte Mails zeigen ihren Text und ihre Anhänge wie jede andere Mail; im Kopf steht „Signiert“. Der Tab „Sicherheit“ nennt den Unterzeichner und zeigt am Mac, ob der Inhalt seit dem Signieren unverändert ist und ob eine Stelle, der Ihr Mac vertraut, das Zertifikat bestätigt. Gehört das Zertifikat zu einer anderen Adresse als der Absender, warnt die App. Auf iPhone und iPad wird die Signatur angezeigt, aber nicht geprüft. Verschlüsselte Mails kann nur der Empfänger mit seinem privaten Schlüssel öffnen; MSG Viewer zeigt Absender, Empfänger und Betreff und kennzeichnet die Mail als verschlüsselt.</p>
 
+<h3 style="font-size:16px; margin-top:20px; margin-bottom:8px;" id="postfach">Kann ich ein ganzes Postfach öffnen?</h3>
+<p>Ja. Öffnen Sie eine <code>.mbox</code>-Datei (etwa aus Thunderbird) mit Ablage › Datei(en) öffnen … oder ziehen Sie sie auf das Fenster: Alle Mails darin erscheinen in der Liste. Ein aus Apple Mail exportiertes Postfach ist ein Ordner mit der Endung <code>.mbox</code>; wählen Sie ihn im selben Dialog aus. Thunderbird legt Postfächer als Dateien ohne Endung im Profilordner ab, auch diese lassen sich öffnen. Einzelne Mails aus Apple Mail (<code>.emlx</code>) und als Webarchiv gesicherte Seiten (<code>.mht</code>) öffnet MSG Viewer ebenfalls, mit Bildern und Formatierung aus der Datei.</p>
+
 <h3 style="font-size:16px; margin-top:20px; margin-bottom:8px;" id="mailkopf">Wo sehe ich den originalen Mailkopf?</h3>
 <p>Im Tab „Kopfzeilen“. Oben stehen Betreff, Absender, Empfänger und Datum, darunter der Zustellweg: über welche Server die Mail gelaufen ist, mit Uhrzeit und Abstand zum vorigen Schritt. Ganz unten steht der Mailkopf, so wie die Mail angekommen ist; „Kopieren“ legt ihn in die Zwischenablage, etwa für Ihre IT. Entwürfe und gesendete Mails haben keinen solchen Kopf.</p>
 
@@ -122,7 +125,7 @@
 <h2>Frequently Asked Questions</h2>
 
 <h3 style="font-size:16px; margin-top:20px; margin-bottom:8px;">What files can MSG Viewer open?</h3>
-<p>MSG Viewer opens <code>.msg</code> files, as created by Microsoft Outlook when exporting emails, Outlook templates (<code>.oft</code>) and internet e-mails (<code>.eml</code>), for example from Apple Mail, Thunderbird or a webmail download. To open an <code>.eml</code>, right-click › Open With › MSG Viewer, or drag it onto the window.</p>
+<p>MSG Viewer opens <code>.msg</code> files, as created by Microsoft Outlook when exporting emails, Outlook templates (<code>.oft</code>) and internet e-mails (<code>.eml</code>), for example from Apple Mail, Thunderbird or a webmail download, as well as mailboxes (<code>.mbox</code>), Apple Mail files (<code>.emlx</code>) and web archives (<code>.mht</code>). To open an <code>.eml</code>, right-click › Open With › MSG Viewer, or drag it onto the window.</p>
 
 <h3 style="font-size:16px; margin-top:20px; margin-bottom:8px;">How do I open a .msg file?</h3>
 <ul>
@@ -161,6 +164,9 @@
 <p>MSG Viewer checks every mail for typical signs of phishing, entirely offline: links that lead somewhere other than they show, sender names with someone else's address, replies going to a different address, disguised programs or Office files with macros as attachments. A traffic light also shows whether the recipient's mail server verified the sender (SPF, DKIM, DMARC). If there is a warning, an orange notice appears below the subject. The check only gives hints: a mail without any hint can still be forged.</p>
 <h3 style="font-size:16px; margin-top:20px; margin-bottom:8px;" id="smime-en">What happens with signed or encrypted mails (S/MIME)?</h3>
 <p>Signed mails show their text and attachments like any other mail, with “Signed” in the header. On the Mac, the Security tab names the signer and shows whether the content is unchanged since signing and whether an authority your Mac trusts vouches for the certificate. If the certificate belongs to a different address than the sender, the app warns you. On iPhone and iPad the signature is shown but not checked. Encrypted mails can only be opened by the recipient with their private key; MSG Viewer shows sender, recipients and subject and marks the mail as encrypted.</p>
+
+<h3 style="font-size:16px; margin-top:20px; margin-bottom:8px;" id="mailbox">Can I open a whole mailbox?</h3>
+<p>Yes. Open an <code>.mbox</code> file (for example from Thunderbird) with File › Open File(s)… or drag it onto the window: all mails in it appear in the list. A mailbox exported from Apple Mail is a folder ending in <code>.mbox</code>; choose it in the same dialog. Thunderbird stores mailboxes as files without an extension in its profile folder; these open too. Single Apple Mail messages (<code>.emlx</code>) and pages saved as web archives (<code>.mht</code>) open as well, with the images and formatting from the file.</p>
 
 <h3 style="font-size:16px; margin-top:20px; margin-bottom:8px;" id="mail-header">Where do I see the original mail header?</h3>
 <p>In the Headers tab. At the top are subject, sender, recipients and date, below them the delivery route: which servers the mail passed through, with the time and the delay since the previous step. At the bottom is the mail header exactly as the mail arrived; “Copy” puts it on the clipboard, for example for your IT team. Drafts and sent mails have no such header.</p>
