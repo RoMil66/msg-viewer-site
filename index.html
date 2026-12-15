@@ -185,11 +185,11 @@
         </svg>
     </div>
     <h1>MSG Viewer</h1>
-    <p class="tagline" lang-content="de" class="active-lang">Outlook .msg Dateien öffnen auf dem Mac — ohne Microsoft Outlook, ohne Abo, ohne Cloud.</p>
+    <p class="tagline active-lang" lang-content="de">Outlook .msg Dateien öffnen auf dem Mac — ohne Microsoft Outlook, ohne Abo, ohne Cloud.</p>
     <p class="tagline" lang-content="en">Open Outlook .msg files on your Mac — no Microsoft Outlook, no subscription, no cloud.</p>
     <a class="cta" href="https://apps.apple.com/app/msg-viewer/id6767487226" lang-content="de">Kostenlos laden</a>
     <a class="cta" href="https://apps.apple.com/app/msg-viewer/id6767487226" lang-content="en">Download Free</a>
-    <p class="price" lang-content="de" class="active-lang">Kostenlos testen · 5 Tage gratis · macOS 13 Ventura oder neuer</p>
+    <p class="price active-lang" lang-content="de">Kostenlos testen · 5 Tage gratis · macOS 13 Ventura oder neuer</p>
     <p class="price" lang-content="en">Free to try · 5 days free · macOS 13 Ventura or later</p>
 </section>
 
@@ -215,7 +215,7 @@
     <div class="features-inner">
         <h2 lang-content="de" class="active-lang">Alles, was Sie brauchen.</h2>
         <h2 lang-content="en">Everything you need.</h2>
-        <div class="feature-grid" lang-content="de" class="active-lang">
+        <div class="feature-grid active-lang" lang-content="de">
             <div class="feature-card">
                 <div class="feature-icon">📨</div>
                 <h3>Doppelklick im Finder</h3>
@@ -295,9 +295,9 @@
 <section class="privacy-section" id="privacy">
     <h2 lang-content="de" class="active-lang">100 % offline. 100 % privat.</h2>
     <h2 lang-content="en">100% offline. 100% private.</h2>
-    <p class="subtitle" lang-content="de" class="active-lang">MSG Viewer sendet keine Daten ins Internet. Keine Analyse, kein Tracking, keine Cloud. Ihre E-Mails bleiben auf Ihrem Mac.</p>
+    <p class="subtitle active-lang" lang-content="de">MSG Viewer sendet keine Daten ins Internet. Keine Analyse, kein Tracking, keine Cloud. Ihre E-Mails bleiben auf Ihrem Mac.</p>
     <p class="subtitle" lang-content="en">MSG Viewer sends no data to the internet. No analytics, no tracking, no cloud. Your emails stay on your Mac.</p>
-    <div class="privacy-badges" lang-content="de" class="active-lang">
+    <div class="privacy-badges active-lang" lang-content="de">
         <div class="privacy-badge">
             <div class="icon">🔒</div>
             <div class="label">Kein Netzwerk</div>
@@ -350,7 +350,7 @@
         <div class="req-list">
             <div class="req-item">
                 <div class="val">macOS 13+</div>
-                <div class="lbl" lang-content="de" class="active-lang">Ventura oder neuer</div>
+                <div class="lbl active-lang" lang-content="de">Ventura oder neuer</div>
                 <div class="lbl" lang-content="en">Ventura or later</div>
             </div>
             <div class="req-item">
@@ -359,7 +359,7 @@
             </div>
             <div class="req-item">
                 <div class="val">&lt; 5 MB</div>
-                <div class="lbl" lang-content="de" class="active-lang">App-Größe</div>
+                <div class="lbl active-lang" lang-content="de">App-Größe</div>
                 <div class="lbl" lang-content="en">App Size</div>
             </div>
         </div>
@@ -378,7 +378,7 @@
 <section class="cta-bottom">
     <h2 lang-content="de" class="active-lang">Jetzt .msg Dateien öffnen.</h2>
     <h2 lang-content="en">Open .msg files now.</h2>
-    <p class="sub" lang-content="de" class="active-lang">Kein Outlook. Kein Abo. 5 Tage kostenlos testen.</p>
+    <p class="sub active-lang" lang-content="de">Kein Outlook. Kein Abo. 5 Tage kostenlos testen.</p>
     <p class="sub" lang-content="en">No Outlook. No subscription. Try free for 5 days.</p>
     <a class="cta" href="https://apps.apple.com/app/msg-viewer/id6767487226" lang-content="de">Kostenlos laden</a>
     <a class="cta" href="https://apps.apple.com/app/msg-viewer/id6767487226" lang-content="en">Download Free</a>
@@ -394,7 +394,7 @@
     </div>
     <div class="sibling active-lang" lang-content="de">Ein ganzes Outlook-Archiv statt einzelner E-Mails? Dafür gibt es <a href="https://romil66.github.io/pst-viewer-site/">PST &amp; OST Viewer</a>.</div>
     <div class="sibling" lang-content="en">A whole Outlook archive instead of single emails? That's what <a href="https://romil66.github.io/pst-viewer-site/">PST &amp; OST Viewer</a> is for.</div>
-    <div class="copy" lang-content="de" class="active-lang">© 2026 Robert Milberger. Alle Rechte vorbehalten.</div>
+    <div class="copy active-lang" lang-content="de">© 2026 Robert Milberger. Alle Rechte vorbehalten.</div>
     <div class="copy" lang-content="en">© 2026 Robert Milberger. All rights reserved.</div>
 </footer>
 
@@ -434,9 +434,7 @@ function switchScreenshot(num, btn) {
 // Auto-detect browser language
 (function() {
     var browserLang = (navigator.language || navigator.userLanguage || 'de').toLowerCase();
-    if (!browserLang.startsWith('de')) {
-        setLang('en');
-    }
+    setLang(browserLang.startsWith('de') ? 'de' : 'en');
 })();
 </script>
 
