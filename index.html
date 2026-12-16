@@ -75,7 +75,7 @@
             box-shadow: 0 20px 60px rgba(0,0,0,0.15);
         }
         @media (prefers-color-scheme: dark) { .screenshot-container { box-shadow: 0 20px 60px rgba(0,0,0,0.5); } }
-        .screenshot-container img { width: 100%; display: block; }
+        .screenshot-container img { width: 100%; height: auto; display: block; }
         .screenshot-tabs {
             display: flex; justify-content: center; gap: 8px; margin-top: 24px; flex-wrap: wrap;
         }
@@ -198,19 +198,21 @@
 
 <section class="screenshot-section" id="screenshot">
     <div class="screenshot-container">
-        <img id="screenshot-img" src="screenshots/Screenshot-1.png" alt="MSG Viewer — Nachrichteninhalt anzeigen" loading="lazy">
+        <img id="screenshot-img" src="screenshots/de/1.png" width="1800" height="1125" alt="MSG Viewer: HTML-Mail im Fenster" loading="lazy">
     </div>
     <div class="screenshot-tabs">
-        <button class="active" onclick="switchScreenshot(1, this)" lang-content="de">Nachricht</button>
-        <button onclick="switchScreenshot(2, this)" lang-content="de">Kopfzeilen</button>
-        <button onclick="switchScreenshot(3, this)" lang-content="de">Anhänge</button>
-        <button onclick="switchScreenshot(4, this)" lang-content="de">Rohdaten</button>
-        <button onclick="switchScreenshot(5, this)" lang-content="de">Helles Erscheinungsbild</button>
-        <button class="active" onclick="switchScreenshot(1, this)" lang-content="en">Body</button>
-        <button onclick="switchScreenshot(2, this)" lang-content="en">Headers</button>
-        <button onclick="switchScreenshot(3, this)" lang-content="en">Attachments</button>
-        <button onclick="switchScreenshot(4, this)" lang-content="en">Raw Data</button>
-        <button onclick="switchScreenshot(5, this)" lang-content="en">Light Mode</button>
+        <button class="active" onclick="switchScreenshot(1)" data-shot="1" lang-content="de">Nachricht</button>
+        <button onclick="switchScreenshot(2)" data-shot="2" lang-content="de">Sicherheit</button>
+        <button onclick="switchScreenshot(3)" data-shot="3" lang-content="de">Kopfzeilen</button>
+        <button onclick="switchScreenshot(4)" data-shot="4" lang-content="de">Anhänge</button>
+        <button onclick="switchScreenshot(5)" data-shot="5" lang-content="de">Suche</button>
+        <button onclick="switchScreenshot(6)" data-shot="6" lang-content="de">Mehrere Mails</button>
+        <button class="active" onclick="switchScreenshot(1)" data-shot="1" lang-content="en">Message</button>
+        <button onclick="switchScreenshot(2)" data-shot="2" lang-content="en">Security</button>
+        <button onclick="switchScreenshot(3)" data-shot="3" lang-content="en">Headers</button>
+        <button onclick="switchScreenshot(4)" data-shot="4" lang-content="en">Attachments</button>
+        <button onclick="switchScreenshot(5)" data-shot="5" lang-content="en">Search</button>
+        <button onclick="switchScreenshot(6)" data-shot="6" lang-content="en">Several emails</button>
     </div>
 </section>
 
@@ -486,6 +488,7 @@
 
 <script>
 var currentLang = 'de';
+var currentShot = 1;
 
 function setLang(lang) {
     currentLang = lang;
@@ -494,6 +497,7 @@ function setLang(lang) {
     });
     document.getElementById('lang-btn').textContent = lang === 'de' ? 'EN' : 'DE';
     document.documentElement.lang = lang;
+    switchScreenshot(currentShot);
     if (lang === 'en') {
         document.title = 'MSG Viewer — Open email files on your Mac: .msg, .eml, .mbox';
         document.querySelector('meta[name="description"]').content =
@@ -509,12 +513,15 @@ function toggleLang() {
     setLang(currentLang === 'de' ? 'en' : 'de');
 }
 
-function switchScreenshot(num, btn) {
-    document.getElementById('screenshot-img').src = 'screenshots/Screenshot-' + num + '.png';
-    document.querySelectorAll('.screenshot-tabs button[lang-content="' + currentLang + '"]').forEach(function(b) {
-        b.classList.remove('active');
+function switchScreenshot(num) {
+    currentShot = num;
+    var img = document.getElementById('screenshot-img');
+    img.src = 'screenshots/' + currentLang + '/' + num + '.png';
+    document.querySelectorAll('.screenshot-tabs button').forEach(function(b) {
+        var active = b.getAttribute('data-shot') === String(num);
+        b.classList.toggle('active', active);
+        if (active && b.getAttribute('lang-content') === currentLang) img.alt = 'MSG Viewer: ' + b.textContent;
     });
-    btn.classList.add('active');
 }
 
 // Auto-detect browser language
